@@ -1,4 +1,4 @@
-name: Java CI Smoke Test
+name: CI Smoke Test (Defect Expose)
 
 on:
   push:
