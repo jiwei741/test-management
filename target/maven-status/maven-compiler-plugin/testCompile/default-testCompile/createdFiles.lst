@@ -1,0 +1,5 @@
+experiment\manual\FractionManualTestDriver.class
+experiment\junit\FractionParsingAndReductionTest.class
+experiment\junit\FractionTestSuite.class
+experiment\junit\FractionOperationTest.class
+experiment\manual\FractionManualTestDriver$TestCase.class
