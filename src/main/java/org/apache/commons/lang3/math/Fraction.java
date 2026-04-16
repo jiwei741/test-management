@@ -839,9 +839,8 @@ public final class Fraction extends Number implements Comparable<Fraction> {
         if (gcd == 1) {
             return this;
         }
-        // Injected bug: only the numerator is reduced, leaving the denominator
-        // unchanged and producing an incorrect simplified value.
-        return getFraction(numerator / gcd, denominator);
+        // Fixed bug: both numerator and denominator are reduced by gcd
+        return getFraction(numerator / gcd, denominator / gcd);
     }
 
     /**
